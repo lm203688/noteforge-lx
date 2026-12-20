@@ -1,0 +1,88 @@
+{
+  "name": "NoteForge",
+  "modules": [
+    "db",
+    "gemini-extract",
+    "settings",
+    "limit",
+    "noteforge",
+    "pro"
+  ],
+  "primaryTab": "noteforge",
+  "modulesCfg": {
+    "db": {
+      "name": "noteforge",
+      "version": 1,
+      "stores": [
+        {
+          "name": "notes",
+          "keyPath": "id",
+          "autoIncrement": true,
+          "indexes": [
+            {
+              "name": "title",
+              "keyPath": "title"
+            },
+            {
+              "name": "updatedAt",
+              "keyPath": "updatedAt"
+            }
+          ]
+        }
+      ]
+    },
+    "settings": {
+      "storageKey": "noteforge_ai_key",
+      "providers": [
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
+      ]
+    },
+    "limit": {
+      "prefix": "noteforge_ai_",
+      "max": 20
+    },
+    "noteforge": {}
+  },
+  "ai": {
+    "required": [
+      "summary"
+    ],
+    "prompt": "You are a knowledge assistant. Answer only from the notes provided below. If the answer is not in the notes, say so. Do not invent facts, do not give medical, legal, tax, or financial advice, and mark anything uncertain as uncertain. Summaries and clusters must be based only on the notes provided. Respond with JSON only: {\"summary\":\"2-4 sentences\",\"clusters\":[{\"label\":\"cluster name\",\"noteIds\":[1,2]}],\"answer\":\"direct answer or explanation\"} where noteIds refer to the ids in the notes provided. Return JSON only.",
+    "mock": {
+      "summary": "Answers generated from your own notes (demo). They are informational only and may contain errors.",
+      "clusters": [
+        {
+          "label": "Project notes",
+          "noteIds": [
+            1,
+            2
+          ]
+        }
+      ],
+      "answer": "This answer is generated from your notes. Check important information against the source."
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01ma8grnz0z9mhgyh3s1avgf34&product=noteforge",
+  "proKey": "noteforge",
+  "proPrice": "14.99",
+  "about": {
+    "name": "NoteForge",
+    "body": "<p>NoteForge is a local-first tool. Keep your notes locally and ask questions from them. No accounts, no servers, no telemetry.</p><h3>AI</h3><p>AI features use a bring-your-own-key model: requests go directly from your browser to the provider you configure (Gemini in v1). We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan includes unlimited core features and up to ~20 AI per month (soft limit). Pro removes the AI limit and adds export.</p><h3>Scope</h3><p>NoteForge is a local notes and knowledge-base tool. AI answers, summaries, and clusters are generated from your own notes using a third-party model; they are informational only, may contain errors, and are not a substitute for verified sources, original documents, or professional advice. Always check important information against the source. v1 does not include cloud sync, multi-device collaboration, sharing, or a mobile native app.</p>"
+  }
+}
