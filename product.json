@@ -1,0 +1,113 @@
+{
+  "name": "NoteForge",
+  "shortName": "NoteForge",
+  "tagline": "Local-first notes and knowledge base with AI answers",
+  "description": "Write Markdown notes, tag them and link them together, and bring your own Gemini key to ask questions, summarize and cluster your own notes. All notes stay on your device. No servers, no accounts, no telemetry.",
+  "theme": "#7c3aed",
+  "category": "Productivity",
+  "price": 14.99,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "book",
+  "free": {
+    "text": "Unlimited local notes plus up to ~20 AI answers per month",
+    "aiLimit": "up to ~20 AI answers per month"
+  },
+  "pro": {
+    "text": "Everything in Free, unlimited AI answers and export of your notes",
+    "price": "$14.99 once"
+  },
+  "features": [
+    "Markdown notes with titles, tags and [[wiki-style]] links between notes",
+    "Search and filter your notes by tag or text",
+    "AI answers, summaries and clusters from your own notes (bring your own Gemini key)",
+    "Export your notes (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Storage",
+      "value": "100% on-device (IndexedDB); nothing is uploaded"
+    },
+    {
+      "label": "AI",
+      "value": "Bring-your-own-key Gemini - we are not in the middle"
+    },
+    {
+      "label": "Answers",
+      "value": "Generated from your own notes; informational only"
+    },
+    {
+      "label": "Price",
+      "value": "$14.99 one-time (Pro); Free tier with soft limits"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "NoteForge vs subscription tools",
+    "headers": [
+      "NoteForge",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$14.99 once",
+        "$10-30/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ],
+      [
+        "AI with your own key",
+        "AI bundled in the subscription"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Are AI answers authoritative?",
+      "a": "No. NoteForge is a local notes and knowledge-base tool. AI answers, summaries, and clusters are generated from your own notes using a third-party model; they are informational only, may contain errors, and are not a substitute for verified sources, original documents, or professional advice. Always check important information against the source."
+    },
+    {
+      "q": "Where is my note data stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded, and the app works offline."
+    },
+    {
+      "q": "How do the AI answers work?",
+      "a": "They use a bring-your-own-key model. Your notes are sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes - unlimited local notes are free, plus up to ~20 AI answers per month. Pro unlocks unlimited AI answers and export."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$14.99 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device tool + local notes with AI answers.",
+  "keywords": [
+    "notes",
+    "knowledge base",
+    "markdown notes",
+    "note taking",
+    "wiki links",
+    "local notes",
+    "privacy",
+    "offline",
+    "ai notes",
+    "ai answers"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "NoteForge: Local-first notes and knowledge base with AI answers, $14.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
