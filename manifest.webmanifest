@@ -1,7 +1,7 @@
 {
   "name": "NoteForge",
   "short_name": "NoteForge",
-  "description": "Log feeding, vaccination, weight and care notes for your pets in one local place, see what is due soon, and bring your own Gemini key for AI care tips built from your own records. All data stays on your device. No servers, no accounts, no telemetry.",
+  "description": "Write Markdown notes, tag them and link them together, and bring your own Gemini key to ask questions, summarize and cluster your own notes. All notes stay on your device. No servers, no accounts, no telemetry.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f7f8fb",
